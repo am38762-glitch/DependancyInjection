@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/UgMain/UgMain.iml" filepath="$PROJECT_DIR$/UgMain/UgMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgSecurity/UgSecurity.iml" filepath="$PROJECT_DIR$/UgSecurity/UgSecurity.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgTax/UgTax.iml" filepath="$PROJECT_DIR$/UgTax/UgTax.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgandaGovSystem.iml" filepath="$PROJECT_DIR$/UgandaGovSystem.iml" />
+    </modules>
+  </component>
+</project>

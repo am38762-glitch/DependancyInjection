@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Ug-Goverment-app.iml" filepath="$PROJECT_DIR$/Ug-Goverment-app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgBiz/UgBiz.iml" filepath="$PROJECT_DIR$/UgBiz/UgBiz.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgId/UgId.iml" filepath="$PROJECT_DIR$/UgId/UgId.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgMain/UgMain.iml" filepath="$PROJECT_DIR$/UgMain/UgMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgPass/UgPass.iml" filepath="$PROJECT_DIR$/UgPass/UgPass.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UgTax/UgTax.iml" filepath="$PROJECT_DIR$/UgTax/UgTax.iml" />
+    </modules>
+  </component>
+</project>
