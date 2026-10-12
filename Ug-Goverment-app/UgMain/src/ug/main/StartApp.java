@@ -49,11 +49,11 @@ class Registry {
 // Unified Interactive Main Execution Class
 public class StartApp {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System
+        Scanner input = new Scanner(System.in);
         boolean running = true;
 
-        System.out.println("=========================================================");
-        System.out.println("    Welcome to the Unified Electronic System of Uganda   ");
+        System. out.println("=========================================================");
+        System. out.println("    Welcome to the Unified Electronic System of Uganda   ");
         System.out.println("=========================================================");
 
         while (running) {
